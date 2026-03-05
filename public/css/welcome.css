@@ -1,0 +1,13 @@
+main {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-image: url('https://img.freepik.com/fotos-premium/foto-coche-estacionado-frente-concesionario_1298493-25967.jpg?semt=ais_hybrid&w=740&q=80');
+    background-position: center;
+    background-size: cover;
+    height: 67.5vh;
+    background-color: rgba(0,0,0,0.5);
+    background-blend-mode: darken;
+}
+
+main h2{
+    font-size: 4rem;
+}
